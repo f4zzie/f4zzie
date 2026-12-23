@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">f4zzie — application and API security</title>
+  <desc id="desc">Banner reading f4zzie, application and API security, with a build, test, fix, verify loop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111a22"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1c2630" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#3b4b59"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#22303c"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="64" y="118" fill="#e6edf3" font-size="56" font-weight="700" letter-spacing="-1">f4zzie</text>
+    <text x="64" y="160" fill="#2dd4bf" font-size="24" font-weight="600">Application &amp; API security</text>
+    <text x="64" y="198" fill="#9aa7b3" font-size="18">I build software, test how attackers could abuse it,</text>
+    <text x="64" y="224" fill="#9aa7b3" font-size="18">engineer the fix and prove it with tests.</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" text-anchor="middle">
+    <g transform="translate(800 96)">
+      <rect x="0" y="0" width="104" height="40" rx="8" fill="#151f28" stroke="#2dd4bf"/>
+      <text x="52" y="25" fill="#e6edf3">build</text>
+    </g>
+    <g transform="translate(960 96)">
+      <rect x="0" y="0" width="104" height="40" rx="8" fill="#151f28" stroke="#f59e0b"/>
+      <text x="52" y="25" fill="#e6edf3">attack</text>
+    </g>
+    <g transform="translate(960 176)">
+      <rect x="0" y="0" width="104" height="40" rx="8" fill="#151f28" stroke="#a78bfa"/>
+      <text x="52" y="25" fill="#e6edf3">fix</text>
+    </g>
+    <g transform="translate(800 176)">
+      <rect x="0" y="0" width="104" height="40" rx="8" fill="#151f28" stroke="#34d399"/>
+      <text x="52" y="25" fill="#e6edf3">verify</text>
+    </g>
+    <g fill="none" stroke="#3b4b59" stroke-width="2">
+      <path d="M906 116H956" marker-end="url(#arrow)"/>
+      <path d="M1012 138V172" marker-end="url(#arrow)"/>
+      <path d="M958 196H908" marker-end="url(#arrow)"/>
+      <path d="M852 174V140" marker-end="url(#arrow)"/>
+    </g>
+  </g>
+</svg>
