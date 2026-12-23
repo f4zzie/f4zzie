@@ -1,75 +1,53 @@
 <p align="center">
-  <img src="https://i.giphy.com/media/YQitE4YNQNahy/giphy.webp" alt="Terminal with scrolling code" width="480"/>
+  <img src="assets/banner.svg" alt="f4zzie — application and API security. I build software, test how attackers could abuse it, engineer the fix and prove it with tests." width="100%">
 </p>
 
-<h1 align="center">Hi, I'm f4zzie 👋</h1>
+I'm a student and emerging security engineer focused on **application and API security**. I build
+real software, then look at it the way an attacker would: where the trust boundaries are, which
+assumptions fail, and what it takes to fix them with tests that prove the fix.
 
-<p align="center">
-  Aspiring security engineer focused on Active Directory, web application security, and mobile security.<br>
-  I learn by breaking things in a lab, then writing up what I found.
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=f4zzie&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+**Now:** hardening my own applications as security case studies, growing APIsec from API
+reconnaissance into API security testing, and preparing for HTB CPTS.
 
 ---
 
-## Focus areas
+### Featured projects
 
-- **Active Directory**: enumeration, attack paths, and defensive hardening in a self-built lab
-- **Web application security**: OWASP Top 10 vulnerabilities, exploited and then fixed
-- **Mobile security**: Android app testing against the OWASP MASVS
-- **Capture the Flag**: regular practice with public write-ups
+| | Project | What it is | Stack |
+|---|---|---|---|
+| 🛰️ | **[APIsec](https://github.com/f4zzie/apisecurity)** | Self-hosted API reconnaissance and inventory platform. Finds endpoints from crawling, JavaScript, OpenAPI, Postman, HAR and Burp files, keeps provenance for each one, and checks every outbound connection against one scope policy at connect time (SSRF and DNS-rebinding defences, cloud-metadata blocking, sandboxed tools). Vulnerability checks are planned, not built yet. | Python · FastAPI · Go · React |
+| 🔬 | **[f4zzie.dev](https://f4zzie.dev)** ([source](https://github.com/f4zzie/MyNotes)) | Hack The Box and CTF writeups, malware-analysis notes and a penetration-testing field manual. The build refuses to publish CTF flags. | Astro · Markdown |
+| 🛒 | **[Soko Bei](https://github.com/f4zzie/soko-bei)** | Crowdsourced Kenyan market prices: Ktor API with hashed one-time codes, JWTs and hashed refresh tokens, Cassandra and MongoDB, and an offline-first Android app. | Kotlin · Ktor · Jetpack Compose |
+| 🌿 | **[AgriTrack](https://github.com/f4zzie/agri_app)** | Farmer-to-buyer marketplace with CSRF protection, ownership checks in every query, hashed single-use reset tokens and login throttling. | PHP 8 · MariaDB · Docker |
+| 🪁 | **[Kite](https://github.com/f4zzie/CompilerLanguage)** | Team-built teaching language: C++20 compiler, Pratt parser and stack bytecode VM, with fuzz tests on the parser. | C++20 · CMake |
 
----
+### Security research
 
-## Home lab
+- **[HTB Active](https://f4zzie.dev/notes/htb-writeup/active/)**: anonymous SMB → Group Policy Preferences password → Kerberoasting → Administrator, with remediation.
+- **[Malware analysis](https://f4zzie.dev/category/malware-analysis/)**: PE headers, strings, Windows API use and process-injection patterns.
+- **[CTF writeups](https://f4zzie.dev/writeups/)**: web, reversing, crypto and binary exploitation.
+- **[Field manual](https://f4zzie.dev/notes/)**: my phase-by-phase reference notes for internal penetration tests.
+- Team **k0mrads**: Top 10 at the I&M Bank Inter-University Cybersecurity CTF 2026.
 
-A lab of deliberately vulnerable targets for safe, legal practice:
+### How I work
 
-| Target | Purpose |
+```text
+understand the system → map trust boundaries → test the assumptions
+→ reproduce the weakness → fix it → add a regression test → write it up
+```
+
+### Toolkit
+
+| Area | Tools I've used in the work above |
 |---|---|
-| DVWA | Classic web vulnerabilities at adjustable difficulty |
-| OWASP Juice Shop | Modern JavaScript app with a wide spread of OWASP Top 10 flaws |
-| Active Directory domain | Attack and defence practice: enumeration, privilege escalation, lateral movement |
+| Languages | Python · Go · Kotlin · Java · PHP · C++ · TypeScript · Dart · Bash · SQL |
+| Offensive security | Burp Suite · Nmap · Impacket · John the Ripper · pwntools · pwndbg · Ghidra |
+| Building | FastAPI · Ktor · Jetpack Compose · Flutter · JavaFX · React · Astro |
+| Data | PostgreSQL · MariaDB/MySQL · Cassandra · MongoDB · SQLite · Firebase |
+| Delivery | Docker · GitHub Actions · Testcontainers · Gitleaks |
 
-The Active Directory environment is built and run in the cloud using the AWS student pack.
+### Contact
 
----
+[f4zzie.dev](https://f4zzie.dev) · [contact@f4zzie.dev](mailto:contact@f4zzie.dev) · [X @f4zzi3](https://x.com/f4zzi3) · [Hack The Box](https://app.hackthebox.com/profile/1381395)
 
-## CTF write-ups
-
-I publish walkthroughs that explain the reasoning behind each step, not just the final flag.
-
-| Platform | What I cover |
-|---|---|
-| Hack The Box | Machines and challenges |
-| TryHackMe | Rooms and learning paths |
-| PicoCTF | Challenges across web, crypto, forensics, and reverse engineering |
-
----
-
-## Mobile security
-
-Android security testing structured around the OWASP Mobile Application Security Verification Standard (MASVS):
-
-- Static and dynamic analysis of Android apps
-- Insecure data storage and communication checks
-- Findings documented against MASVS requirements
-
----
-
-## How I work
-
-- Everything is tested only on systems I own or have explicit permission to test
-- Write-ups focus on methodology: reconnaissance, hypothesis, exploitation, and remediation
-- Each finding ends with how it would be detected and fixed
-
----
-
-## Let's connect
-
-I'm open to security internships, collaboration on labs and CTFs, and feedback on my write-ups. Open an issue on any of my repos or reach out through my profile.
-
-<p align="center"><i>Learn it, break it, document it, fix it.</i></p>
+<sub>Everything here was tested on systems I own, training platforms, or targets I was authorised to test.</sub>
