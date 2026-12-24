@@ -12,7 +12,7 @@ I build software, investigate how applications can be abused, and engineer secur
 
 I'm a student working towards application and API security engineering. My projects are real applications and security tools: I build them, map their trust boundaries, look for the assumptions an attacker could break, fix what I find and keep the tests that prove each fix. I write up the reasoning so others can check it.
 
-**Now:** growing APIsec from API reconnaissance towards API security testing, and preparing for HTB CPTS.
+**Now:**  preparing for HTB CPTS.
 
 ---
 
