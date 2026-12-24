@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
-  <title id="title">f4zzie — application and API security</title>
-  <desc id="desc">Banner reading f4zzie, application and API security, with a build, test, fix, verify loop.</desc>
+  <title id="title">f4zzie — application security, API security, offensive security</title>
+  <desc id="desc">Banner reading f4zzie: application security, API security and offensive security. I build software, investigate how applications can be abused, and engineer security controls that can be tested and verified. A build, attack, fix, verify loop is drawn on the right.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -19,9 +19,9 @@
 
   <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
     <text x="64" y="118" fill="#e6edf3" font-size="56" font-weight="700" letter-spacing="-1">f4zzie</text>
-    <text x="64" y="160" fill="#2dd4bf" font-size="24" font-weight="600">Application &amp; API security</text>
-    <text x="64" y="198" fill="#9aa7b3" font-size="18">I build software, test how attackers could abuse it,</text>
-    <text x="64" y="224" fill="#9aa7b3" font-size="18">engineer the fix and prove it with tests.</text>
+    <text x="64" y="160" fill="#2dd4bf" font-size="21" font-weight="600">Application Security · API Security · Offensive Security</text>
+    <text x="64" y="198" fill="#9aa7b3" font-size="18">I build software, investigate how applications can be abused,</text>
+    <text x="64" y="224" fill="#9aa7b3" font-size="18">and engineer security controls that can be tested and verified.</text>
   </g>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" text-anchor="middle">
